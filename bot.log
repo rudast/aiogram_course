@@ -9,3 +9,10 @@ dispatcher.py:172 #INFO     [2025-12-03 16:24:29,625] - Update id=150027837 is n
 dispatcher.py:491 #WARNING  [2025-12-03 16:24:38,025] - Received SIGINT signal
 dispatcher.py:395 #INFO     [2025-12-03 16:24:38,031] - Polling stopped for bot @podegebot id=5909406480 - 'ЕГЭ по информатике'
 dispatcher.py:594 #INFO     [2025-12-03 16:24:38,032] - Polling stopped
+config.py:12 #INFO     [2025-12-05 21:28:39,524] - Successed to load token from .env
+bot.py:19 #INFO     [2025-12-05 21:28:39,774] - Bot successfully authorized
+dispatcher.py:566 #INFO     [2025-12-05 21:28:39,843] - Start polling
+dispatcher.py:363 #INFO     [2025-12-05 21:28:39,918] - Run polling for bot @podegebot id=5909406480 - 'ЕГЭ по информатике'
+dispatcher.py:491 #WARNING  [2025-12-05 21:31:17,176] - Received SIGINT signal
+dispatcher.py:395 #INFO     [2025-12-05 21:31:17,181] - Polling stopped for bot @podegebot id=5909406480 - 'ЕГЭ по информатике'
+dispatcher.py:594 #INFO     [2025-12-05 21:31:17,181] - Polling stopped

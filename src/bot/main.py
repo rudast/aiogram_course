@@ -1,9 +1,9 @@
 import asyncio
 
 
-from .bot import setup_bot
-from .config import load_settings, setup_logging
-from .dispatcher import setup_dispatcher
+from bot import setup_bot
+from config import load_settings, setup_logging
+from dispatcher import setup_dispatcher
 
 
 async def main() -> None:
